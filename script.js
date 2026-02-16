@@ -18,8 +18,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const tracks = [
         { name: 'BRAZILIAN DANÇA', video: 'video1.mp4' },
         { name: 'MONTAGEM RUGADA', video: 'video2.mp4' },
-        { name: 'ENVY', video: 'video3.mp4' },
-        { name: 'MTG ARC', video: 'video4.mp4' }
+        { name: 'Jumpstyle', video: 'video3.mp4' },
+        { name: 'Funk Criminal', video: 'video4.mp4' }
     ];
 
     let currentTrack = 0;
@@ -143,4 +143,5 @@ document.addEventListener('DOMContentLoaded', () => {
         waves.classList.remove('active');
         isPlaying = false;
     });
+
 });
